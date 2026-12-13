@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: 200px 200px;
+    justify-content: center;
+    column-gap: 60px;
+    row-gap: 10px;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2rem;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:nth-child(1) {
+    background-color: #d95980;
+}
+
+.btn:nth-child(2) {
+    background-color: #f99b45;
+}
+
+.btn:nth-child(3) {
+    background-color: #63aac0;
+}
+
+.btn:nth-child(4) {
+    background-color: #819ff9;
+}
+
+.flash {
+    background-color: white !important;
+}
+
+.userFlash {
+    background-color: green !important;
+} 
